@@ -1,5 +1,7 @@
 # AutoTyper - Advanced Text Automation Tool
 
+> **Cross-Platform Support**: This AutoTyper is particularly developed for Mac and Linux users, with full Windows compatibility.
+
 A powerful Python-based autotyper application with a modern GUI interface that allows you to automatically type text with customizable speed and timing controls.
 
 ## Available Versions
